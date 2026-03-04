@@ -24,7 +24,6 @@
   <ItemGroup>
 	<ProjectReference Include="..\Domain\Domain.csproj" />
 	<ProjectReference Include="..\Infraestructure\Infraestructure.csproj" />
-	<ProjectReference Include="..\MLModel\MLModel.csproj" />
   </ItemGroup>    
 
 </Project>
